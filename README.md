@@ -7,4 +7,3 @@ A lightweight, page-backed linear arena allocator written in C17 using POSIX `mm
 ```bash
 make
 ./test_arena
-```bash
